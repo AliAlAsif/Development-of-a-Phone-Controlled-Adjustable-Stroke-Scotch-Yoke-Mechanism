@@ -1,8 +1,8 @@
-# Phone-controlled adjustable-stroke Scotch yoke
+# Development of a Phone-Controlled Adjustable Stroke Scotch Yoke Mechanism
 
 [![Bench demonstration showing the Scotch yoke and its web controller](media/scotch-yoke-demo.jpg)](media/scotch-yoke-demo.mp4)
 
-[Watch the 25-second bench demonstration](media/scotch-yoke-demo.mp4)
+[Watch the 25-second bench demonstration](media/scotch-yoke-demo.mp4) · [Read the full report (PDF)](docs/ME3200_Scotch_Yoke_Report.pdf)
 
 This ME 3200 project at Khulna University of Engineering & Technology converts rotary motion into reciprocating motion. Moving the crank pin along the radial slot sets the stroke. An ESP32 serves a web page that commands the PWM duty of an L298N motor driver connected to an N20 gearmotor.
 
@@ -45,3 +45,7 @@ Nine crank-pin resets produced **21.5–122.5 mm** of measured slider travel. Th
 These thresholds were measured during clockwise operation at a recorded 7.9 V supply. Stop thresholds were recorded while gradually lowering duty. A separate full-duty run measured approximately **136 rpm** at the uncoupled gearmotor output. Coupled crank speed remains to be measured.
 
 Built and tested by Ali Al Asif.
+
+## License
+
+The [MIT License](firmware/LICENSE) applies to the ESP32 firmware only.
