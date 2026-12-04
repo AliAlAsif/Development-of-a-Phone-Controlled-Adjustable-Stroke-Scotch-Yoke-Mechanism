@@ -1,0 +1,4 @@
+crank_radius_mm,start_pwm_percent,stop_pwm_percent,supply_voltage_v,direction
+12.0,50,40,7.9,clockwise
+30,65,53,7.9,clockwise
+57.0,76,70,7.9,clockwise

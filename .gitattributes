@@ -1,0 +1,6 @@
+*.SLDASM binary
+*.SLDPRT binary
+*.step -text
+*.pdf binary
+*.mp4 binary
+*.jpg binary

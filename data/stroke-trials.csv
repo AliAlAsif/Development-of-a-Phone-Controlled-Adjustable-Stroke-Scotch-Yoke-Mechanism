@@ -1,0 +1,10 @@
+setting,trial,crank_radius_mm,lower_reading_mm,upper_reading_mm,measured_stroke_mm,ideal_stroke_mm,signed_error_mm
+Small,1,12.0,0,23.0,23.0,24.0,-1.0
+Small,2,12.0,0,22.0,22.0,24.0,-2.0
+Small,3,11.0,0,21.50,21.50,22.0,-0.50
+Middle,1,28.50,0,56.0,56.0,57.00,-1.00
+Middle,2,31.80,0,63.50,63.50,63.60,-0.10
+Middle,3,27.50,0,55.0,55.0,55.00,0.00
+Large,1,60,0,122.50,122.50,120,2.50
+Large,2,59.0,0,119.0,119.0,118.0,1.0
+Large,3,56.0,0,113.0,113.0,112.0,1.0
